@@ -33,6 +33,12 @@ const Prise = [
     "630 руб.",
     "200 руб."
 ];
+const products = Name.map((name, i) => ({
+  name: name,
+  poster: Poster[i],
+  categor: Categor[i],
+  prise: Prise[i]
+}));
 
 const objectName = document.getElementById('objectName')
 const ball = document.getElementById('ball')
@@ -40,53 +46,53 @@ const tease = document.getElementById('tease')
 const intellect = document.getElementById('intellect')
 const objectList = document.getElementById('objectList')
 
-function FilterList(){
-    return Categor.find((product) => {
-        if (ball.checked){
-  return product.Categor === "Мяч";
-}}).find((product) => {
-        if (tease.checked){
-  return product.Categor === "Дразнилка";
-}}).find((product) => {
-        if (intellect.checked){
-  return product.Categor === "Интерактивная игрушка";
-}})
+function FilterList() {
+  const query = objectName.value.trim().toLowerCase();
+  const anyChecked = ball.checked || tease.checked || intellect.checked;
+
+  return products.filter(product => {
+    const matchName = query === '' || product.name.toLowerCase().includes(query);
+
+    const matchCategory = !anyChecked ||
+      (ball.checked && product.categor === 'Мяч') ||
+      (tease.checked && product.categor === 'Дразнилка') ||
+      (intellect.checked && product.categor === 'Интерактивная игрушка');
+
+    return matchName && matchCategory;
+  });
 }
 
 function renderList() {
     objectList.innerHTML = '';
 
-    FilterList.forEach((name, index) => {
-        const item = document.createElement('li');
-        item.className = "i"
+  FilterList().forEach(product => {
+    const item = document.createElement('li');
+    item.className = 'i';
 
-        const poster = document.createElement('img');
-        poster.src = Poster[index];
-        poster.alt = '';
-        poster.width = 64;
-        poster.className = "p"
+    const poster = document.createElement('img');
+    poster.src = product.poster;
+    poster.alt = '';
+    poster.width = 64;
+    poster.className = 'p';
 
-        const title = document.createElement('span');
-        title.textContent = name;
-        title.className = "t"
+    const title = document.createElement('span');
+    title.textContent = product.name;
+    title.className = 't';
 
-        const categori = document.createElement('span');
-        categori.textContent = Categor[index];
-        categori.className = "c"
+    const categori = document.createElement('span');
+    categori.textContent = product.categor;
+    categori.className = 'c';
 
-        const prise = document.createElement('span');
-        prise.textContent = Prise[index];
-        prise.className = "pris"
+    const prise = document.createElement('span');
+    prise.textContent = product.prise;
+    prise.className = 'pris';
 
-        item.append(poster, title, categori, prise);
-        objectList.append(item);
-
-    });
-
+    item.append(poster, title, categori, prise);
+    objectList.append(item);
+  });
 }
 renderList()
-
-
 ball.addEventListener('change', renderList)
 tease.addEventListener('change', renderList)
 intellect.addEventListener('change', renderList)
+objectName.addEventListener('input', renderList)

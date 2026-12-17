@@ -10,15 +10,31 @@
 </head>
 
 <body>
-    <div class = "poisk">
-        <label><input id="objectName" type="text" placeholder="Поиск..."></label>
-        </div>
-    <label>
-        <input type="checkbox" id="ball"> Мячики
-        <input type="checkbox" id="tease"> Дразнилки
-        <input type="checkbox" id="intellect"> Интерактивные
-    </label>
-    <ul id="objectList"></ul>
+    <div class="poisk">
+        <label>
+            <input type="text" id="objectName" placeholder="Поиск...">
+        </label>
+    </div>
+
+    <div class="dfnsdf">
+        <div class="group">
+        <label class="filter">
+            <input type="checkbox" id="ball"> Мячики
+        </label>
+        <label class="filter">
+            <input type="checkbox" id="tease"> Дразнилки
+        </label>
+        <label class="filter">
+            <input type="checkbox" id="intellect"> Интерактивные
+        </label>
+    </div>
+    <div class="content">
+        <ul class="list" id="objectList"></ul>
+    </div>
+    </div>
+    
+    
+
 </body>
 
 </html>
