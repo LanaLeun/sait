@@ -3,19 +3,22 @@
 
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Магазин игрушек для котов</title>
     <script src="index.js" defer></script>
+    <link rel="stylesheet" href="index.css">
 </head>
 
 <body>
-    <div>
-        <label><input type="checkbox" id="K1"> категория1</label>
-        <label><input type="checkbox" id="K2"> категория2</label>
-        <label><input type="checkbox" id="K3"> категория3</label>
-    </div>
-    <ul id="cardList"></ul>
+    <div class = "poisk">
+        <label><input id="objectName" type="text" placeholder="Поиск..."></label>
+        </div>
+    <label>
+        <input type="checkbox" id="ball"> Мячики
+        <input type="checkbox" id="tease"> Дразнилки
+        <input type="checkbox" id="intellect"> Интерактивные
+    </label>
+    <ul id="objectList"></ul>
 </body>
 
 </html>
