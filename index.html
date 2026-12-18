@@ -10,30 +10,38 @@
 </head>
 
 <body>
-    <div class="poisk">
-        <label>
-            <input type="text" id="objectName" placeholder="Поиск...">
-        </label>
-    </div>
+    <label>
+        <input class="poisk" type="text" id="objectName" placeholder="Поиск...">
+    </label>
 
     <div class="dfnsdf">
         <div class="group">
-        <label class="filter">
-            <input type="checkbox" id="ball"> Мячики
-        </label>
-        <label class="filter">
-            <input type="checkbox" id="tease"> Дразнилки
-        </label>
-        <label class="filter">
-            <input type="checkbox" id="intellect"> Интерактивные
-        </label>
+            <label class="filter">
+                <input type="checkbox" id="ball"> Мячики
+            </label>
+            <label class="filter">
+                <input type="checkbox" id="tease"> Дразнилки
+            </label>
+            <label class="filter">
+                <input type="checkbox" id="intellect"> Интерактивные
+            </label>
+            <p>Цена</p>
+            <label>
+                <input type="number" id="minPrise" placeholder="От">
+            </label>
+            <label>
+                <input type="number" id="maxPrise" placeholder="До">
+            </label>
+        </div>
+        <div class="addObject">
+
+        </div>
+        <div class="content">
+            <ul class="list" id="objectList"></ul>
+        </div>
     </div>
-    <div class="content">
-        <ul class="list" id="objectList"></ul>
-    </div>
-    </div>
-    
-    
+
+
 
 </body>
 
