@@ -14,12 +14,13 @@ body {
 .poisk {
     width: 500px;
     height: 30px;
+    margin: 20px;
 }
 
-.dfnsdf {
+.page {
     display: flex;
-    margin: 25px;
-    gap: 50px;
+    gap: 30px;
+    align-items: flex-start;
 }
 
 .poisk {
@@ -28,20 +29,31 @@ body {
 
 .group {
     width: 250px;
-    height: 230px;
+    height: auto;
+    min-height: 120px;
     padding: 20px;
+    font-size: 15px;
     background-color: #817070;
     display: flex;
     flex-direction: column;
-    gap: 15px;
+    gap: 10px;
     flex-shrink: 0;
+    border-radius: 20px;
 }
 
 .list {
-    display: flex;
-    flex-wrap: wrap;
-    width: 1000px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
 
+.sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
 }
 
 li {
@@ -56,9 +68,40 @@ li {
     gap: 3px;
 }
 
-.content {
-    background-color: rgb(255, 255, 255);
-    width: 800px;
+p {
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+#messageName,
+#messagePrise,
+#messageCategor,
+#messagePoster {
+    color: #e74c3c;
+    font-size: 13px;
+}
+
+.poleFilter {
     display: flex;
-    border-radius: 20px;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.catalog {
+    flex: 1;
+    background: #fff;
+    border-radius: 16px;
+    padding: 30px;
+}
+
+
+.addObject {
+    display: flex;
+    flex-direction: column;
+
+    gap: 5px;
+    min-height: 120px;
+    padding: 20px;
+    border-radius: 12px;
+    background-color: #817070;
 }

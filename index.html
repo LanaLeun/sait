@@ -14,54 +14,54 @@
         <input class="poisk" type="text" id="objectName" placeholder="Поиск...">
     </label>
 
-    <div class="dfnsdf">
-        <div class="poleFilter">
+    <div class="page">
+        <aside class="sidebar">
             <div class="group">
-            <label class="filter">
-                <input type="checkbox" id="ball"> Мячики
-            </label>
-            <label class="filter">
-                <input type="checkbox" id="tease"> Дразнилки
-            </label>
-            <label class="filter">
-                <input type="checkbox" id="intellect"> Интерактивные
-            </label>
-            <p>Цена</p>
-            <label>
-                <input type="number" id="minPrise" placeholder="От">
-            </label>
-            <label>
-                <input type="number" id="maxPrise" placeholder="До">
-            </label>
-        </div>
-        <div class="addObject">
-            <p>Добавить новый товар</p>
-            <label>
-                <input type="text" id="newName" placeholder="Название товара">
-                <p id="messageName"></p>
-            </label>
-            <select id="categoryList" class="reportlist">
-            <option value="">Выберите категорию товара</option>
-            <option value="Мячики">Мячики</option>
-            <option value="Дразнилки">Дразнилки</option>
-            <option value="Интерактивные">Интерактивные</option>
-        </select>
-        <p id="messageCategor"></p>
-            <label>
-                <input type="text" id="newPrise" placeholder="Цена товара">
-                <p id="messagePrise"></p>
-            </label>
-            <label>
-                <input type="text" id="newPoster" placeholder="Ссылка на изображение">
-                <p id="messagePoster"></p>
-            </label>
-            <button id="addTovar" type="button">Добавить</button>
-        </div>
-        </div>
-        
-        <div class="content">
+                <label class="filter">
+                    <input type="checkbox" id="ball"> Мячики
+                </label>
+                <label class="filter">
+                    <input type="checkbox" id="tease"> Дразнилки
+                </label>
+                <label class="filter">
+                    <input type="checkbox" id="intellect"> Интерактивные
+                </label>
+                <p>Цена</p>
+                <label>
+                    <input type="number" id="minPrise" placeholder="От">
+                </label>
+                <label>
+                    <input type="number" id="maxPrise" placeholder="До">
+                </label>
+            </div>
+            <div class="addObject">
+                <p>Добавить новый товар</p>
+                <label>
+                    <input type="text" id="newName" placeholder="Название товара">
+                    <p id="messageName"></p>
+                </label>
+                <select id="categoryList" class="reportlist">
+                    <option value="">Выберите категорию товара</option>
+                    <option value="Мячики">Мячики</option>
+                    <option value="Дразнилки">Дразнилки</option>
+                    <option value="Интерактивные">Интерактивные</option>
+                </select>
+                <p id="messageCategor"></p>
+                <label>
+                    <input type="text" id="newPrise" placeholder="Цена товара">
+                    <p id="messagePrise"></p>
+                </label>
+                <label>
+                    <input type="text" id="newPoster" placeholder="Ссылка на изображение">
+                    <p id="messagePoster"></p>
+                </label>
+                <button id="addTovar" type="button">Добавить</button>
+            </div>
+        </aside>
+
+        <main class="catalog">
             <ul class="list" id="objectList"></ul>
-        </div>
+        </main>
     </div>
 
 
