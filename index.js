@@ -66,7 +66,7 @@ function FilterList() {
   const anyChecked = ball.checked || tease.checked || intellect.checked;
 
   return products.filter(product => {
-    const price = parseInt(product.prise, 10); // "100 руб." → 100
+    const price = parseInt(product.prise, 10);
     const matchName = query === '' || product.name.toLowerCase().includes(query);
 
     const matchCategory = !anyChecked ||
